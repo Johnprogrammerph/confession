@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="design.css">
+    <title>Something</title>
+</head>
+<style>
+  body 
+{
+        font-family: Arial, sans-serif;
+        background-color: #ee9ca7;
+        text-align: center;
+        margin-top: 90px;
+    }
+
+    audio {
+        width: 300px; /* Set the width of the audio player */
+        margin-top: 5px;
+    }
+
+
+    @import url('https://fonts.cdnfonts.com/css/midnights-on-the-shore');
+
+/* CSS for typing animation */
+.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  font-size:20px;
+  font-family: 'Midnights on the Shore', sans-serif;
+  border-right: .15em;
+  animation: typing 4s steps(40);
+  text-align: left; /* Align text to the left */
+  visibility: hidden; /* Hide the text initially */
+}
+
+/* Typing animation keyframes */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 150% }
+}
+
+h1 {
+    color: #dd4b4b;
+    font-family: 'Pacifico', cursive;
+    font-size: 3em;
+    margin-bottom:-5px;
+}
+.container {
+    width: 100%;
+    height: 400px;
+    max-width: 1000px; /* Adjust width to fit longer messages if needed */
+    padding: 10px;
+    margin: 2px auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    overflow: hidden; /* Ensures content fits within container */
+    box-sizing: border-box; /* Ensures padding and border are included in the width/height */
+}
+
+/* Adjust container height if needed */
+.container p {
+    margin: 0;
+    padding: 0;
+}
+
+.icons {
+    margin: -20px 0;
+    font-size: 2em;
+    color: #dd4b4b;
+}
+
+.icons i {
+    margin: 0 5px;
+    transition: transform 0.3s ease;
+}
+
+.icons i:hover {
+    transform: scale(1.2);
+}
+
+.link-section {
+  margin: 10px;
+    margin-top: 30px;
+}
+
+.google-form-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dd4b4b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.google-form-link:hover {
+    background-color: #ff4c4c;
+}
+
+</style>
+<body>  
+      <h1>Listen to the Music</h1>
+  <!-- Add the audio file -->
+    <audio controls autoplay loop>
+        <source src="Eight Letters.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio> 
+  <div class="container">
+
+
+    <h2>💌My Confession💌</h2>
+
+
+    <!-- HTML content with typing effect -->
+<p>
+    <span id="line1" class="subdescrip-1-28032-0 typing">
+        I’ve been holding onto these feelings for a long time, and I think it's time to let them out. Every
+    </span>
+  </p>
+  <p>
+    <span id="line2" class="subdescrip-1-28032-0 typing">
+        conversation we share and each moment we connect online is something I deeply value. The way you
+    </span>
+  </p>
+  <p>
+    <span id="line3" class="subdescrip-1-28032-0 typing">
+        smile when you open your camera during our class, the way you laugh in every conversation we share
+    </span>
+  </p>
+  <p>
+    <span id="line4" class="subdescrip-1-28032-0 typing">
+        with each other. You’ve been in my thoughts more than I’d like to admit, and I find myself
+    </span>
+  </p>
+  <p>
+    <span id="line5" class="subdescrip-1-28032-0 typing">
+        daydreaming about what it would be like to be with you. I can’t help but wonder if you might feel
+    </span>
+  </p>
+  <p>
+    <span id="line6" class="subdescrip-1-28032-0 typing">
+        the same way too. I’m not sure how you’ll react to this, but I believe it's better to be honest about
+    </span>
+  </p>
+  <p>
+    <span id="line7" class="subdescrip-1-28032-0 typing">
+        how I feel. So here it is: I like you. A lot. More than just a friend. I hope this doesn’t
+    </span>
+  </p>
+  <p>
+    <span id="line8" class="subdescrip-1-28032-0 typing">
+        change anything between us, especially since we’re in the same group, but if you feel
+    </span>
+  </p>
+  <p>
+    <span id="line9" class="subdescrip-1-28032-0 typing">
+        the same way, I’d love to explore what this could be together.
+    </span>
+  </p><br>
+  <p>
+    <span id="line9" class="subdescrip-1-28032-0 typing">
+      -IJ
+    </span>
+  </p> 
+</div>
+
+<div class="icons">
+  <i class="fas fa-heart"></i>
+  <i class="fas fa-kiss-wink-heart"></i>
+  <i class="fas fa-grin-hearts"></i>
+  <i class="fas fa-heartbeat"></i>
+</div>
+
+<div class="link-section">
+  <p>If you’d like to share your thoughts, please Say Something using the link below:</p>
+  <a href="https://forms.gle/4qbX1j3atP1Csash9" target="_blank" class="google-form-link">Say Something 💬</a>
+</div>
+
+
+</body>
+    <script src="function.js">
+      // JavaScript to control the animation
+  const spanElements = document.querySelectorAll('.subdescrip-1-28032-0');
+  const typingDuration = 4000; // 4 seconds
+
+  function animateLines(index) {
+    const spanElement = spanElements[index];
+    spanElement.style.visibility = 'visible'; // Show the text before typing
+
+    const text = spanElement.textContent;
+    spanElement.textContent = '';
+
+    let i = 0;
+    function typeWriter() {
+      if (i < text.length) {
+        spanElement.textContent += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, typingDuration / text.length);
+      } else {
+        if (index === spanElements.length - 1) {
+          // If it's the last line, hide all lines after typing
+          setTimeout(() => {
+            spanElements.forEach(element => {
+              element.style.visibility = 'hidden';
+            });
+            // Repeat the typing animation for all lines
+            setTimeout(() => {
+              animateLines(0);
+            }, 10); // Wait for 1 second before starting the animation again
+          }, typingDuration);
+        } else {
+          animateLines(index + 1); // Move to the next line
+        }
+      }
+    }
+    typeWriter();
+  }
+
+  animateLines(0); // Start animating the first line
+    </script>
+</html>

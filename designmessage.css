@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ee9ca7;
+    text-align: center;
+    margin-top: 90px;
+}
+
+@import url('https://fonts.cdnfonts.com/css/midnights-on-the-shore');
+
+.heartbeat {
+    font-size: 20px;
+    color: #ff69b4;
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    75% {
+        transform: scale(1.1);
+    }
+}
+
+/* CSS for typing animation */
+.typing {
+    overflow: hidden;
+    white-space: normal; /* Allows text wrapping */
+    font-size: 20px;
+    font-family: 'Midnights on the Shore', sans-serif;
+    animation: typing 4s steps(40);
+    text-align: left; 
+    visibility: visible; /* Ensures it's visible */
+}
+
+/* Typing animation keyframes */
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% } /* Adjusts width dynamically */
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 20px;
+    margin: 50px auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    overflow: hidden; 
+    box-sizing: border-box;
+}
+
+.container p {
+    margin: 0;
+    padding: 0;
+}
+
+.icons {
+    margin: -20px 0;
+    font-size: 2em;
+    color: #dd4b4b;
+}
+
+.icons i {
+    margin: 0 5px;
+    transition: transform 0.3s ease;
+}
+
+.icons i:hover {
+    transform: scale(1.2);
+}
+
+.link-section {
+    margin: 10px;
+    margin-top: 30px;
+}
+
+.google-form-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dd4b4b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.google-form-link:hover {
+    background-color: #ff4c4c;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    h2.heartbeat {
+        font-size: 18px;
+    }
+
+    .typing {
+        font-size: 18px;
+        white-space: normal; /* Text will wrap on smaller screens */
+    }
+
+    .icons i {
+        font-size: 24px;
+        margin: 0 8px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h2.heartbeat {
+        font-size: 16px;
+    }
+
+    .typing {
+        font-size: 16px;
+        white-space: normal; /* Ensures the text wraps */
+    }
+
+    .google-form-link {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .icons i {
+        font-size: 20px;
+        margin: 0 5px;
+    }
+
+    .link-section {
+        margin-top: 20px;
+    }
+}
+
+/* General responsive adjustments */
+@media only screen and (max-width: 320px) {
+    .container {
+        padding: 5px;
+    }
+
+    h2.heartbeat {
+        font-size: 14px;
+    }
+
+    .typing {
+        font-size: 14px;
+        white-space: normal; /* Ensures text visibility on very small screens */
+    }
+
+    .google-form-link {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .icons i {
+        font-size: 18px;
+        margin: 0 4px;
+    }
+
+    .link-section {
+        margin-top: 15px;
+    }
+}
